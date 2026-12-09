@@ -1,108 +1,71 @@
-# 🌤️ Tugo's Weather App – Chrome Extension
+<div align="center">
 
-A privacy-first, modern Chrome extension that displays current weather and 5-day forecasts for any city worldwide.  
-Built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS**.
+# Tugo Weather
 
-> 🧩 Published on Chrome Web Store:  
-> https://chromewebstore.google.com/detail/kelfigfhomnnebheemdoobjedlcbohfa?utm_source=item-share-cb
+**The forecast, without the clutter.**
 
----
+A clean Chrome extension for checking current weather and upcoming forecasts, built with React and TypeScript.
 
-## 🚀 Features
+[Install from Chrome Web Store](https://chromewebstore.google.com/detail/kelfigfhomnnebheemdoobjedlcbohfa) · [Source code](https://github.com/Tuguldurs526/chrome-weather-extension) · [Issues](https://github.com/Tuguldurs526/chrome-weather-extension/issues)
 
-- Current weather (temperature, humidity, wind, conditions)
-- 5-day forecast with daily summaries
-- Location search for any city worldwide
-- Toggle between °C / °F
-- Privacy-first: No data collection or tracking — your OpenWeather API key is stored locally
-- Modern UI: Responsive, minimal, and fast
+</div>
 
 ---
 
-## 🛠️ Technologies Used
+![Weather extension interface](image.png)
 
-- **React.js** – UI library for building components
-- **TypeScript** – Type-safe JavaScript
-- **Vite** – Fast bundler and development server
-- **Tailwind CSS** – Utility-first CSS framework
-- **Chrome Extensions API (Manifest V3)** – For browser extension functionality
-- **OpenWeather API** – For real-time weather and forecast data
-- **ESLint** – Code linting and style enforcement
-- **PostCSS** – CSS transformation and optimization
-- **Git** – Version control
+## What it does
 
----
+- Search for weather in cities around the world.
+- See current conditions, humidity, and wind.
+- Review a five-day forecast.
+- Switch between Celsius and Fahrenheit.
+- Save the API key and preferences locally in the browser.
 
-## ⚙️ Getting Started
+## Technology
 
-### 🔑 How to Get an OpenWeather API Key
+**React · TypeScript · Vite · Tailwind CSS · Chrome Manifest V3 · OpenWeather API**
 
-1. Visit https://openweathermap.org/
-2. Sign up or log in
-3. Click your profile icon and go to “My API keys”
-4. Click “Create Key” and name it (e.g., "Tugo Weather App")
-5. Copy the generated API key
-6. Paste it into the extension’s Options page after installing
+## Getting started
 
-### 🧪 Local Development
+### Install
 
-#### 1. Clone the repository
+Install from the [Chrome Web Store](https://chromewebstore.google.com/detail/kelfigfhomnnebheemdoobjedlcbohfa), then enter your own OpenWeather API key in the extension's Options page.
 
+### Local development
 
-```git clone https://github.com/yourusername/weather-extension.git```
-```cd weather-extension```
+```bash
+git clone https://github.com/Tuguldurs526/chrome-weather-extension.git
+cd chrome-weather-extension
+npm install
+npm run dev
+```
 
+To build the extension:
 
-#### 2. Install dependencies
+```bash
+npm run build
+```
 
-```npm install```
+Open `chrome://extensions`, enable **Developer mode**, select **Load unpacked**, and choose the generated `dist/` folder.
 
+## Configuration and privacy
 
-#### 3. Development build (for popup preview)
+Create an API key at [OpenWeather](https://openweathermap.org/api). The extension makes weather requests using the key you provide and stores it with your local browser preferences.
 
-```npm run dev```
-Open ```http://localhost:5173``` to preview the popup in your browser.
+The project does not include analytics or an account-based tracking service. Your browser communicates with the weather provider to retrieve forecast data; review that provider's privacy practices before using its API.
 
+**Do not commit personal API keys or include them in screenshots.**
 
-#### 4. Build for Chrome Extension
+## Development
 
-```npm run build```
-This will generate a dist/ folder with all extension files.
+```bash
+npm run lint
+npm run build
+```
 
-#### 5. Load the extension in Chrome
+Found an issue or have a feature request? [Open an issue](https://github.com/Tuguldurs526/chrome-weather-extension/issues).
 
-- Open chrome://extensions (enable Developer mode)
-- Click Load unpacked
-- Select the dist/ folder
+## License
 
-
-## 🔑 How to Use
-First time use:
-1. Click the extension icon. You’ll be prompted to enter your own OpenWeather API key in the Options page.
-
-2. Search any city to get current weather and forecast.
-
-3. Toggle between °C and °F as needed.
-
-## 🔒 Privacy
-No personal data is collected, stored, or shared.
-
-Your API key and preferences are only stored locally in your browser.
-
-All weather data is fetched directly from OpenWeather.
-
-## 🖼️ Screenshots
-
-![alt text](image.png)
-
-## 📦 Contributing
-
-Pull requests and issues are welcome!
-
-## 📄 License
-
-MIT
-
-## 🙋 Questions?
-
-Open an issue or contact [tuguldur.js83@gmail.com or github.com/Tuguldurs526].
+[MIT](LICENSE).
